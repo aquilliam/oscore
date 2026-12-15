@@ -8,9 +8,9 @@ require (
 )
 
 require (
-	github.com/pion/dtls/v4 v4.0.2 // indirect
-	golang.org/x/crypto v0.59.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	github.com/pion/dtls/v4 v4.0.3 // indirect
+	golang.org/x/crypto v0.61.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 )
 
 replace github.com/aquilliam/oscore => ../
